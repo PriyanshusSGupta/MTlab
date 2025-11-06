@@ -1,0 +1,6 @@
+"""
+This file was moved to the repository root (../pyproject.toml).
+
+Keep a single pyproject.toml at the project root so `pip install git+...` works
+from the repository URL.
+"""
